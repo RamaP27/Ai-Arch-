@@ -1,0 +1,6 @@
+{
+  "name": "Resume Studio",
+  "description": "Tailored resume builder, ATS job-description matcher, and A4 PDF exporter for Rama P.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

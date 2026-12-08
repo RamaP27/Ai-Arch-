@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Crisp two-column resume sheet silhouette inside 66dp safe zone -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M34,26 L64,26 L74,36 L74,82 C74,84.2 72.2,86 70,86 L34,86 C31.8,86 30,84.2 30,82 L30,30 C30,27.8 31.8,26 34,26 Z" />
+    <!-- Left slate sidebar band mirroring Rama P's resume format -->
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M34,26 L45,26 L45,86 L34,86 C31.8,86 30,84.2 30,82 L30,30 C30,27.8 31.8,26 34,26 Z" />
+    <!-- Monogram avatar circle on sidebar -->
+    <path
+        android:fillColor="#475569"
+        android:pathData="M37.5,35 m-4,0 a4,4 0,1,0 8,0 a4,4 0,1,0 -8,0" />
+    <!-- Folded corner accent -->
+    <path
+        android:fillColor="#0D9488"
+        android:pathData="M64,26 L74,36 L66,36 C64.9,36 64,35.1 64,34 Z" />
+    <!-- Header bar -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M49,39 L68,39 L68,43 L49,43 Z" />
+    <!-- Teal highlight rule -->
+    <path
+        android:fillColor="#0D9488"
+        android:pathData="M49,46 L62,46 L62,48.5 L49,48.5 Z" />
+    <!-- Body lines -->
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M49,54 L69,54 L69,56.5 L49,56.5 Z" />
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M49,60 L66,60 L66,62.5 L49,62.5 Z" />
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M49,68 L69,68 L69,70.5 L49,70.5 Z" />
+    <path
+        android:fillColor="#64748B"
+        android:pathData="M49,74 L63,74 L63,76.5 L49,76.5 Z" />
+</vector>

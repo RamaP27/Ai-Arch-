@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Resume Studio</string>
+    <string name="nav_preview">Preview</string>
+    <string name="nav_match">JD Match</string>
+    <string name="nav_edit">Edit</string>
+    <string name="nav_export">Export</string>
+    <string name="mode_tailored">Tailored</string>
+    <string name="mode_original">Original</string>
+    <string name="template_sidebar">Classic Sidebar</string>
+    <string name="template_ats">ATS Clean</string>
+    <string name="action_export_pdf">Export PDF</string>
+    <string name="action_save_pdf">Save A4 PDF</string>
+    <string name="action_share_pdf">Share PDF</string>
+    <string name="action_copy_text">Copy ATS Text</string>
+    <string name="action_copy_markdown">Copy Markdown</string>
+    <string name="action_copy_pitch">Copy Pitch Note</string>
+    <string name="highlight_keywords">Highlight JD Keywords</string>
+    <string name="cd_export_pdf">Export resume as A4 PDF</string>
+    <string name="cd_share_pdf">Share resume PDF</string>
+    <string name="cd_toggle_keywords">Toggle job description keyword highlights</string>
+    <string name="cd_zoom_in">Zoom in resume preview</string>
+    <string name="cd_zoom_out">Zoom out resume preview</string>
+    <string name="cd_reset_zoom">Reset preview zoom</string>
+    <string name="cd_add_item">Add item</string>
+    <string name="cd_delete_item">Remove item</string>
+    <string name="cd_edit_section">Expand or collapse section</string>
+    <string name="msg_pdf_saved">A4 PDF saved successfully.</string>
+    <string name="msg_pdf_error">Could not export PDF. Please try again.</string>
+    <string name="msg_copied_text">ATS plain-text resume copied to clipboard.</string>
+    <string name="msg_copied_markdown">Markdown resume copied to clipboard.</string>
+    <string name="msg_copied_pitch">Tailored recruiter note copied to clipboard.</string>
+    <string name="msg_preset_tailored">Loaded JD-tailored resume preset.</string>
+    <string name="msg_preset_original">Loaded original PDF resume preset.</string>
+</resources>
